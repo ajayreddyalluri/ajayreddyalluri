@@ -1,6 +1,6 @@
 # Hi, I'm Ajay Reddy 👋
 
-### Software Developer | Java | Full-Stack Development | AI/ML Enthusiast
+### Software Developer | Java | Python | Full-Stack Development | AI/ML Enthusiast
 
 I'm a Computer Science graduate interested in building practical software applications and AI-powered solutions.
 
